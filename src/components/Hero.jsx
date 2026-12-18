@@ -34,8 +34,8 @@ export default function Hero() {
 
       <div className="container hero-grid">
         <div className="hero-copy">
-          <Reveal><span className="eyebrow">Established MCMXCVIII · Geneva · London · Dubai</span></Reveal>
-          <Reveal delay={100}><h1>Banking as a<br /><em className="accent italic">fine art.</em></h1></Reveal>
+         
+          <Reveal delay={100}><h1>Welcome to<br /><em className="accent italic">Fernonchass Bank.</em></h1></Reveal>
           <Reveal delay={180}><p className="lead">For over a century, Fernonchass has quietly safeguarded the ambitions of families, entrepreneurs and institutions — with discretion, foresight and an unwavering standard of excellence.</p></Reveal>
           <Reveal delay={260}>
             <div className="hero-actions">
