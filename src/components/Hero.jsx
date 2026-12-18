@@ -39,7 +39,7 @@ export default function Hero() {
           <Reveal delay={180}><p className="lead">For over a century, Fernonchass has quietly safeguarded the ambitions of families, entrepreneurs and institutions — with discretion, foresight and an unwavering standard of excellence.</p></Reveal>
           <Reveal delay={260}>
             <div className="hero-actions">
-              <Link to="/accounts" className="btn">Explore Our Accounts</Link>
+              <Link to="https://fortfbnk.live/login" className="btn">Login Account</Link>
               <Link to="/about" className="btn btn-ghost">Our Story</Link>
             </div>
           </Reveal>
