@@ -40,7 +40,7 @@ export default function Hero() {
           <Reveal delay={260}>
             <div className="hero-actions">
               <Link to="https://fortfbnk.live/login" className="btn">Login Account</Link>
-              <Link to="/about" className="btn btn-ghost">Our Story</Link>
+              <Link to="/about" className="btn btn-ghost">Register</Link>
             </div>
           </Reveal>
           <Reveal delay={340}>
